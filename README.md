@@ -1,1 +1,1 @@
-# CRUDProductosJsp
+Aplicación web en Java JSP con conexión a MySQL que implementa operaciones CRUD (Crear, Leer, Actualizar, Eliminar) para productos. Proyecto en desarrollo; algunas funcionalidades están completas y otras pendientes de ajuste.
